@@ -15,3 +15,6 @@
 - [Terms](reference-guide/04_terms.md)
 - [Transition rules](reference-guide/05_transition_rules.md)
 
+# Avalla — Reference Guide
+
+- [Avalla — Reference Guide](avalla-ref-guide/index.md)
